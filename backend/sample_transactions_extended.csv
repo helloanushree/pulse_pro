@@ -1,0 +1,151 @@
+tx_id,user_id,date,merchant,amount,category
+tx0001,u1,2026-05-01,Cafe Mumbai,145,Food
+tx0002,u1,2026-05-01,Uber Delhi,280,Transport
+tx0003,u1,2026-05-02,Amazon India,1250,Shopping
+tx0004,u1,2026-05-02,BigBasket Groceries,420,Food
+tx0005,u1,2026-05-03,Netflix India,499,Entertainment
+tx0006,u1,2026-05-03,Cafe Bangalore,165,Food
+tx0007,u1,2026-05-04,Flipkart,890,Shopping
+tx0008,u1,2026-05-04,Local Metro,80,Transport
+tx0009,u1,2026-05-05,Starbucks India,220,Food
+tx0010,u1,2026-05-05,Myntra,1500,Shopping
+tx0011,u1,2026-05-06,Local Train,45,Transport
+tx0012,u1,2026-05-06,Zomato,340,Food
+tx0013,u1,2026-05-07,Spotify,119,Entertainment
+tx0014,u1,2026-05-07,Cafe Kochi,135,Food
+tx0015,u1,2026-05-08,Amazon India,2100,Shopping
+tx0016,u1,2026-05-08,Ola Cabs,180,Transport
+tx0017,u1,2026-05-09,Subway India,280,Food
+tx0018,u1,2026-05-09,Nykaa,650,Shopping
+tx0019,u1,2026-05-10,McDonalds,195,Food
+tx0020,u1,2026-05-10,RedBus,450,Transport
+tx0021,u1,2026-05-11,Dominoz,380,Food
+tx0022,u1,2026-05-11,PepperTown,720,Shopping
+tx0023,u1,2026-05-12,Local Dhaba,95,Food
+tx0024,u1,2026-05-12,BookMyShow,400,Entertainment
+tx0025,u1,2026-05-13,Pure Veg Restaurant,120,Food
+tx0026,u1,2026-05-13,Ajio,580,Shopping
+tx0027,u1,2026-05-14,Uber Mumbai,320,Transport
+tx0028,u1,2026-05-14,KFC India,310,Food
+tx0029,u1,2026-05-15,Reliance Digital,1800,Shopping
+tx0030,u1,2026-05-15,Paytm Bill Pay,1200,Utilities
+tx0031,u1,2026-05-16,1MG Pharmacy,350,Healthcare
+tx0032,u1,2026-05-16,Cafe Mumbai,155,Food
+tx0033,u1,2026-05-17,MakeMyTrip,980,Transport
+tx0034,u1,2026-05-17,Amazon Prime,149,Entertainment
+tx0035,u1,2026-05-18,BigBasket Groceries,580,Food
+tx0036,u1,2026-05-18,Vijay Sales,2500,Shopping
+tx0037,u1,2026-05-19,Uber Delhi,240,Transport
+tx0038,u1,2026-05-19,Zomato,290,Food
+tx0039,u1,2026-05-20,PharmEasy,420,Healthcare
+tx0040,u1,2026-05-20,Cafe Bangalore,140,Food
+tx0041,u1,2026-05-21,Flipkart,1100,Shopping
+tx0042,u1,2026-05-21,Local Metro,65,Transport
+tx0043,u1,2026-05-22,Netflix India,499,Entertainment
+tx0044,u1,2026-05-22,McDonalds,210,Food
+tx0045,u1,2026-05-23,Myntra,1850,Shopping
+tx0046,u1,2026-05-23,Ola Cabs,160,Transport
+tx0047,u1,2026-05-24,Starbucks India,240,Food
+tx0048,u1,2026-05-24,NetMeds,280,Healthcare
+tx0049,u1,2026-05-25,Amazon India,1650,Shopping
+tx0050,u1,2026-05-25,Cafe Kochi,125,Food
+tx0051,u1,2026-05-26,Turnato Cabs,220,Transport
+tx0052,u1,2026-05-26,Subway India,260,Food
+tx0053,u1,2026-05-27,Disney+ Hotstar,149,Entertainment
+tx0054,u1,2026-05-27,Dominoz,350,Food
+tx0055,u1,2026-05-28,Nykaa,780,Shopping
+tx0056,u1,2026-05-28,Local Train,40,Transport
+tx0057,u1,2026-05-29,BigBasket Groceries,510,Food
+tx0058,u1,2026-05-29,Apollo Pharmacy,450,Healthcare
+tx0059,u1,2026-05-30,Flipkart,920,Shopping
+tx0060,u1,2026-05-30,Cafe Mumbai,160,Food
+tx0061,u1,2026-05-31,Uber Mumbai,290,Transport
+tx0062,u1,2026-05-31,KFC India,295,Food
+tx0063,u1,2026-06-01,OTT Play,180,Entertainment
+tx0064,u1,2026-06-01,Zomato,380,Food
+tx0065,u1,2026-06-02,PepperTown,650,Shopping
+tx0066,u1,2026-06-02,Local Metro,75,Transport
+tx0067,u1,2026-06-03,Pure Veg Restaurant,110,Food
+tx0068,u1,2026-06-03,BSNL Broadband,850,Utilities
+tx0069,u1,2026-06-04,Amazon India,1420,Shopping
+tx0070,u1,2026-06-04,Cafe Bangalore,150,Food
+tx0071,u1,2026-06-05,Ola Cabs,195,Transport
+tx0072,u1,2026-06-05,McDonalds,185,Food
+tx0073,u1,2026-06-06,BookMyShow,350,Entertainment
+tx0074,u1,2026-06-06,Dominoz,320,Food
+tx0075,u1,2026-06-07,Myntra,1680,Shopping
+tx0076,u1,2026-06-07,Local Train,50,Transport
+tx0077,u1,2026-06-08,Starbucks India,230,Food
+tx0078,u1,2026-06-08,1MG Pharmacy,380,Healthcare
+tx0079,u1,2026-06-09,Flipkart,1050,Shopping
+tx0080,u1,2026-06-09,Cafe Kochi,130,Food
+tx0081,u2,2026-05-02,Cafe Mumbai,155,Food
+tx0082,u2,2026-05-02,Uber Delhi,310,Transport
+tx0083,u2,2026-05-03,Amazon India,1850,Shopping
+tx0084,u2,2026-05-03,BigBasket Groceries,480,Food
+tx0085,u2,2026-05-04,Netflix India,499,Entertainment
+tx0086,u2,2026-05-04,Cafe Bangalore,175,Food
+tx0087,u2,2026-05-05,Flipkart,1120,Shopping
+tx0088,u2,2026-05-05,Local Metro,90,Transport
+tx0089,u2,2026-05-06,Starbucks India,250,Food
+tx0090,u2,2026-05-06,Myntra,1950,Shopping
+tx0091,u2,2026-05-07,Local Train,55,Transport
+tx0092,u2,2026-05-07,Zomato,390,Food
+tx0093,u2,2026-05-08,Spotify,119,Entertainment
+tx0094,u2,2026-05-08,Cafe Kochi,145,Food
+tx0095,u2,2026-05-09,Amazon India,2350,Shopping
+tx0096,u2,2026-05-09,Ola Cabs,210,Transport
+tx0097,u2,2026-05-10,Subway India,310,Food
+tx0098,u2,2026-05-10,Nykaa,720,Shopping
+tx0099,u2,2026-05-11,McDonalds,220,Food
+tx0100,u2,2026-05-11,RedBus,520,Transport
+tx0101,u2,2026-05-12,Dominoz,410,Food
+tx0102,u2,2026-05-12,PepperTown,780,Shopping
+tx0103,u2,2026-05-13,Local Dhaba,105,Food
+tx0104,u2,2026-05-13,BookMyShow,450,Entertainment
+tx0105,u2,2026-05-14,Pure Veg Restaurant,130,Food
+tx0106,u2,2026-05-14,Ajio,620,Shopping
+tx0107,u2,2026-05-15,Uber Mumbai,350,Transport
+tx0108,u2,2026-05-15,KFC India,340,Food
+tx0109,u2,2026-05-16,Reliance Digital,2100,Shopping
+tx0110,u2,2026-05-16,Paytm Bill Pay,1400,Utilities
+tx0111,u2,2026-05-17,1MG Pharmacy,390,Healthcare
+tx0112,u2,2026-05-17,Cafe Mumbai,165,Food
+tx0113,u2,2026-05-18,MakeMyTrip,1100,Transport
+tx0114,u2,2026-05-18,Amazon Prime,149,Entertainment
+tx0115,u2,2026-05-19,BigBasket Groceries,620,Food
+tx0116,u2,2026-05-19,Vijay Sales,2800,Shopping
+tx0117,u2,2026-05-20,Uber Delhi,270,Transport
+tx0118,u2,2026-05-20,Zomato,320,Food
+tx0119,u2,2026-05-21,PharmEasy,460,Healthcare
+tx0120,u2,2026-05-21,Cafe Bangalore,160,Food
+tx0121,u3,2026-05-03,Cafe Mumbai,140,Food
+tx0122,u3,2026-05-03,Uber Delhi,295,Transport
+tx0123,u3,2026-05-04,Amazon India,1580,Shopping
+tx0124,u3,2026-05-04,BigBasket Groceries,450,Food
+tx0125,u3,2026-05-05,Netflix India,499,Entertainment
+tx0126,u3,2026-05-05,Cafe Bangalore,155,Food
+tx0127,u3,2026-05-06,Flipkart,980,Shopping
+tx0128,u3,2026-05-06,Local Metro,70,Transport
+tx0129,u3,2026-05-07,Starbucks India,210,Food
+tx0130,u3,2026-05-07,Myntra,1420,Shopping
+tx0131,u3,2026-05-08,Local Train,48,Transport
+tx0132,u3,2026-05-08,Zomato,310,Food
+tx0133,u3,2026-05-09,Spotify,119,Entertainment
+tx0134,u3,2026-05-09,Cafe Kochi,128,Food
+tx0135,u3,2026-05-10,Amazon India,1980,Shopping
+tx0136,u3,2026-05-10,Ola Cabs,175,Transport
+tx0137,u3,2026-05-11,Subway India,265,Food
+tx0138,u3,2026-05-11,Nykaa,590,Shopping
+tx0139,u3,2026-05-12,McDonalds,188,Food
+tx0140,u3,2026-05-12,RedBus,420,Transport
+tx0141,u3,2026-05-13,Dominoz,360,Food
+tx0142,u3,2026-05-13,PepperTown,690,Shopping
+tx0143,u3,2026-05-14,Local Dhaba,88,Food
+tx0144,u3,2026-05-14,BookMyShow,380,Entertainment
+tx0145,u3,2026-05-15,Pure Veg Restaurant,115,Food
+tx0146,u3,2026-05-15,Ajio,540,Shopping
+tx0147,u3,2026-05-16,Uber Mumbai,300,Transport
+tx0148,u3,2026-05-16,KFC India,285,Food
+tx0149,u3,2026-05-17,Reliance Digital,1650,Shopping
+tx0150,u3,2026-05-17,Paytm Bill Pay,1100,Utilities
